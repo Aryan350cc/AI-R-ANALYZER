@@ -1,0 +1,35 @@
+Job Title: Senior Python Developer
+
+Company: Tech Innovations Inc.
+
+Description:
+We are seeking a talented Senior Python Developer with 5+ years of experience to join our growing team.
+
+Responsibilities:
+- Design and develop scalable Python applications
+- Collaborate with cross-functional teams on software architecture
+- Conduct code reviews and mentor junior developers
+- Implement machine learning models using TensorFlow and scikit-learn
+- Optimize database queries and improve application performance
+
+Requirements:
+- 5+ years of Python development experience
+- Strong knowledge of Django and Flask frameworks
+- Experience with SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Proficiency in REST API design and development
+- Experience with Docker and Kubernetes for containerization
+- Knowledge of AWS cloud services
+- Git version control expertise
+- Experience with CI/CD pipelines (Jenkins, GitLab CI)
+- Understanding of Agile/Scrum methodologies
+- Strong problem-solving and communication skills
+
+Nice to Have:
+- Experience with reactive programming
+- Knowledge of Apache Spark
+- Contributions to open-source projects
+- Experience with microservices architecture
+- Data visualization skills
+
+Salary: $120,000 - $150,000/year
+Location: Remote

@@ -1,0 +1,780 @@
+python
+java
+javascript
+typescript
+c++
+c#
+go
+rust
+ruby
+php
+swift
+kotlin
+scala
+perl
+r
+matlab
+sql
+mongodb
+postgresql
+mysql
+sqlite
+oracle
+cassandra
+docker
+kubernetes
+lambda
+serverless
+git
+github
+gitlab
+bitbucket
+jenkins
+circleci
+gitlab ci
+travis ci
+devops
+ci/cd
+flask
+django
+fastapi
+spring
+spring boot
+asp.net
+node.js
+express.js
+rest api
+graphql
+soap
+microservices
+react
+vue
+angular
+svelte
+jquery
+bootstrap
+tailwind
+material design
+html
+css
+sass
+less
+webpack
+vite
+babel
+jest
+mocha
+cypress
+selenium
+junit
+pytest
+unittest
+tdd
+bdd
+aws
+azure
+gcp
+google cloud
+heroku
+digitalocean
+linode
+terraform
+ansible
+puppet
+chef
+elasticsearch
+redis
+memcached
+rabbitmq
+kafka
+activemq
+tensorflow
+pytorch
+scikit-learn
+keras
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+anaconda
+apache spark
+hadoop
+hive
+pig
+scala
+airflow
+etl
+data warehouse
+snowflake
+bigquery
+redshift
+tableau
+power bi
+looker
+data visualization
+machine learning
+deep learning
+nlp
+computer vision
+reinforcement learning
+neural networks
+agile
+scrum
+kanban
+jira
+confluence
+slack
+asana
+monday.com
+trello
+bitbucket
+perforce
+svn
+mercurial
+oauth
+jwt
+saml
+ldap
+active directory
+ssl
+tls
+openssl
+https
+cors
+csrf
+xss
+sql injection
+penetration testing
+security audit
+owasp
+cms
+wordpress
+joomla
+drupal
+magento
+shopify
+prestashop
+adobe xd
+figma
+sketch
+invision
+zeplin
+prototyping
+wireframing
+user research
+user testing
+ux design
+ux research
+accessibility
+wcag
+seo
+sem
+google analytics
+mixpanel
+segment
+amplitude
+product management
+business analysis
+financial modeling
+excel
+vba
+sql development
+stored procedures
+triggers
+views
+indexes
+query optimization
+performance tuning
+api gateway
+load balancing
+cdn
+message queues
+pub sub
+event driven
+reactive programming
+functional programming
+object oriented
+design patterns
+solid principles
+clean code
+refactoring
+unit testing
+integration testing
+e2e testing
+load testing
+stress testing
+chaos engineering
+monitoring
+prometheus
+grafana
+elk stack
+splunk
+logstash
+kibana
+new relic
+datadog
+application performance management
+incident management
+post mortem
+root cause analysis
+service mesh
+istio
+envoy
+nginx
+apache
+graphene
+rest
+webhooks
+http
+websocket
+grpc
+thrift
+avro
+protobuf
+json
+xml
+yaml
+toml
+dockerfile
+docker compose
+kubernetes manifest
+helm
+istio
+knative
+serverless framework
+sam
+chalice
+zappa
+wsgi
+asgi
+gunicorn
+uvicorn
+nginx configuration
+apache configuration
+machine learning
+deep learning
+tensorflow
+keras
+pytorch
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+nltk
+spacy
+computer vision
+nlp
+react
+react native
+vue.js
+angular
+svelte
+ember
+html
+css
+scss
+less
+tailwind
+bootstrap
+webpack
+babel
+gulp
+grunt
+npm
+yarn
+pnpm
+frontend
+backend
+fullstack
+ui
+ux
+design
+figma
+adobe xd
+photoshop
+illustrator
+linux
+windows
+macos
+unix
+bash
+shell
+powershell
+grep
+sed
+awk
+vim
+git
+svn
+mercurial
+json
+xml
+yaml
+toml
+redis
+memcached
+elasticsearch
+solr
+rabbitmq
+kafka
+activemq
+apache
+nginx
+iis
+tomcat
+jetty
+redis
+elasticsearch
+hadoop
+spark
+hive
+pig
+flume
+sqoop
+presto
+druid
+aws
+azure
+gcp
+heroku
+digital ocean
+linode
+firebase
+cloudflare
+aws s3
+aws ec2
+aws lambda
+aws rds
+aws dynamodb
+aws cloudfront
+azure vm
+azure app service
+azure sql
+gcp compute
+gcp storage
+gcp datastore
+docker
+kubernetes
+docker compose
+terraform
+ansible
+puppet
+chef
+vagrant
+packer
+consul
+vault
+prometheus
+grafana
+elk stack
+datadog
+newrelic
+splunk
+agile
+scrum
+kanban
+xp
+waterfall
+lean
+devops
+tdd
+bdd
+ddd
+cqrs
+microservices
+api gateway
+load balancing
+caching
+cdn
+logging
+monitoring
+alerting
+incident management
+sre
+platform engineering
+data engineering
+data science
+data analysis
+business intelligence
+analytics
+bi tools
+tableau
+power bi
+qlik
+looker
+sisense
+microstrategy
+sap
+salesforce
+erp
+crm
+hr management
+project management
+collaboration
+trello
+jira
+asana
+monday
+notion
+slack
+teams
+confluence
+sharepoint
+documentation
+wiki
+javadoc
+sphinx
+swagger
+openapi
+postman
+insomnia
+testing
+unit testing
+integration testing
+e2e testing
+performance testing
+load testing
+security testing
+penetration testing
+jest
+mocha
+chai
+pytest
+unittest
+mockito
+selenium
+cucumber
+gherkin
+jmeter
+gatling
+quality assurance
+qa
+bug tracking
+defect management
+test automation
+continuous testing
+behavioral testing
+smoke testing
+regression testing
+api testing
+web testing
+mobile testing
+accessibility testing
+usability testing
+security
+cybersecurity
+ssl
+tls
+oauth
+jwt
+saml
+ldap
+active directory
+firewall
+vpn
+encryption
+hashing
+cryptography
+owasp
+pen testing
+vulnerability assessment
+compliance
+gdpr
+hipaa
+soc 2
+iso 27001
+blockchain
+ethereum
+bitcoin
+smart contracts
+solidity
+web3
+defi
+nft
+cryptocurrency
+distributed systems
+architecture
+design patterns
+mvp
+mvc
+mvvm
+mvi
+redux
+vuex
+mobx
+async programming
+promise
+async await
+callback
+observable
+reactive programming
+functional programming
+oop
+inheritance
+polymorphism
+encapsulation
+abstraction
+composition
+pattern matching
+immutability
+pure functions
+side effects
+version control
+branching
+merging
+rebasing
+cherry picking
+stashing
+tags
+hooks
+linting
+formatting
+prettier
+eslint
+pylint
+rubocop
+sonarqube
+code quality
+technical debt
+refactoring
+optimization
+profiling
+benchmarking
+debugging
+logging
+tracing
+monitoring
+observability
+distributed tracing
+apm
+performance optimization
+memory management
+garbage collection
+thread management
+concurrency
+parallelism
+synchronization
+locks
+semaphores
+mutex
+race conditions
+deadlock
+livelock
+starvation
+scalability
+availability
+reliability
+performance
+latency
+throughput
+bandwidth
+capacity planning
+autoscaling
+load balancing
+failover
+disaster recovery
+backup
+replication
+synchronization
+consistency
+availability
+partition tolerance
+cap theorem
+eventual consistency
+causal consistency
+linearizability
+serialization
+transactions
+acid
+base
+brewer's theorem
+distributed consensus
+paxos
+raft
+byzantine
+two phase commit
+web services
+soap
+rest
+graphql
+mqtt
+amqp
+grpc
+protobuf
+thrift
+avro
+messagepack
+cbor
+xml rpc
+json rpc
+http
+https
+websocket
+server sent events
+polling
+long polling
+websub
+webhook
+dependency injection
+ioc container
+service locator
+factory pattern
+singleton
+observer
+decorator
+strategy
+command
+adapter
+builder
+prototype
+facade
+proxy
+bridge
+composite
+template method
+iterator
+mediator
+chain of responsibility
+interpreter
+state
+visitor
+memento
+null object
+object pool
+type object
+property pattern
+value object
+dto
+entity
+aggregate
+repository
+unit of work
+active record
+data mapper
+query object
+query builder
+specification pattern
+lazy loading
+eager loading
+batch loading
+n plus one problem
+database normalization
+denormalization
+indexing
+query optimization
+query plans
+explain
+vacuum
+analyze
+partitioning
+sharding
+replication
+clustering
+backup
+restore
+migration
+versioning
+liquibase
+flyway
+alembic
+monolithic
+microservices
+serverless
+functions as a service
+containerization
+orchestration
+service mesh
+istio
+linkerd
+consul
+nomad
+swarm
+api gateway
+rate limiting
+circuit breaker
+bulkhead
+retry
+timeout
+fallback
+tracing
+logging
+metrics
+health checks
+readiness probe
+liveness probe
+graceful shutdown
+signal handling
+process management
+zero downtime deployment
+blue green deployment
+canary deployment
+feature flags
+a b testing
+experimentation
+metrics
+okr
+okr
+kpi
+slo
+sli
+slo
+budget
+burn rate
+error budget
+chaos engineering
+fault injection
+resilience testing
+load testing
+stress testing
+spike testing
+endurance testing
+smoke testing
+sanity testing
+critical path testing
+exploratory testing
+ad hoc testing
+best practices
+solid principles
+dry principle
+kiss principle
+yagni principle
+separation of concerns
+single responsibility
+open closed
+liskov substitution
+interface segregation
+dependency inversion
+communication
+collaboration
+code review
+pair programming
+mob programming
+mentoring
+knowledge sharing
+documentation
+technical writing
+presentation
+blogging
+community
+open source
+contribution
+license
+gpl
+apache
+mit
+bsd
+creative commons
+
+pytest
+unittest
+ci/cd
+devops
+linux
+bash
+powershell
+git
+github
+gitlab
+bitbucket
